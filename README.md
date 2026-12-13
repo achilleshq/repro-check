@@ -10,7 +10,7 @@ bug reports, maintained by [Achilles](https://achilleshq.ai).
 - **How to run:** `npx @credda/repro-check issue.md`. See [Use](#use).
 - **How to test:** `npm ci`, then `npm run check` (typecheck and tests). See [Quick start for contributors](#quick-start-for-contributors).
 - **Owner:** Engineering: Martin Muskov
-- **Links:** [Confluence home](https://credda.atlassian.net/wiki/spaces/credda/overview), [Jira Engineering board](https://credda.atlassian.net/jira/software/projects/EN/boards)
+- **Website and reports:** [achilleshq.ai](https://achilleshq.ai). A bug: open an issue here. A security problem: see [SECURITY.md](SECURITY.md), never a public issue.
 
 Most bug reports cannot be reproduced from what they contain. The snippet calls
 a function it never defines, the version is missing, the reporter says what
