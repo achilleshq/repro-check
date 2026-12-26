@@ -66,8 +66,7 @@ three days later.
 
 [Achilles](https://achilleshq.ai) is Code Security and Quality for the Agentic Era.
 Given a bug report or a security vulnerability, its engine works to reproduce
-the failure and diagnose the cause. Achilles is pre-release and is
-being built with early teams.
+the failure and diagnose the cause. Achilles is pre-release.
 
 `repro-check` works on the report that arrives before any of that can start. A
 report with no version, no observed value and a snippet that calls an undefined
